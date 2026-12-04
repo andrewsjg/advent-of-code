@@ -38,14 +38,6 @@ func colourIndex(colour rune, colours []rune) (int, bool) {
 	return 0, false
 }
 
-func getNextColour(current rune, colours []rune) rune {
-	i, ok := colourIndex(current, colours)
-	if !ok {
-		return 0
-	}
-	return colours[(i+1)%len(colours)]
-}
-
 func getDistance(start, dest rune, colours []rune) (int, bool) {
 
 	distance := 0
