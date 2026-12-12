@@ -163,7 +163,7 @@ func part2(instructions []string) int {
 			}
 		}
 
-		// Iterative depth-first search until the frontiers set is empty.
+		// Iterative depth-first search until the frontier set is empty.
 		for len(frontierSet) > 0 {
 			newFrontierSet := make(map[int]struct{})
 			for val := range frontierSet {
