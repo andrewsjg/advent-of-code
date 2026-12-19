@@ -156,7 +156,7 @@ func part2(instructions []string) int {
 
 		if len(strconv.Itoa(currentValue)) <= 4 {
 
-			// if the value isnt already in the values set then add it to the frontier set
+			// if the value isn't already in the values set then add it to the frontier set
 			if _, exists := values[currentValue]; !exists {
 				frontierSet[currentValue] = struct{}{}
 				values[currentValue] = struct{}{}
